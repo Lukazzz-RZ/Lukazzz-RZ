@@ -4,7 +4,7 @@
 
 Physics graduate and Mathematics undergraduate at the University of Zaragoza, Spain, pursuing an integrated double-degree programme. My research interests include lattice field theory, Monte Carlo methods, numerical analysis and the numerical integration of differential equations.
 
-[ORCID: 0009-0008-4565-1751](https://orcid.org/0009-0008-4565-1751)
+[ORCID: 0009-0008-4565-1751](https://orcid.org/0009-0008-4565-1751) · [arXiv](https://arxiv.org/abs/2611.05402) · [LinkedIn](https://www.linkedin.com/in/lramirezzalduendo/)
 
 ## Research and preprints
 
